@@ -1,0 +1,10 @@
+Coloque aqui os arquivos do Press Kit com estes nomes exatos
+(são os links usados na seção "Área do contratante" do index.html):
+
+  release-oficial.pdf
+  fotos-divulgacao.zip
+  rider-tecnico.pdf
+  mapa-de-palco.pdf
+
+Se preferir hospedar no Google Drive, troque o href de cada card no index.html
+pelo link de compartilhamento.

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jorginhosantos.com.br/sitemap.xml
